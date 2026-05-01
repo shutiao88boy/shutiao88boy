@@ -1,4 +1,5 @@
 ## Hi there 👋
+一名退伍自学java的研究生，希望在28年毕业能找到一份满意的工作。😄
 
 <!--
 **shutiao88boy/shutiao88boy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
